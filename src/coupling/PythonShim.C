@@ -21,14 +21,13 @@ extern "C"
         std::vector<double> stress(Hydrostaticstress_input, Hydrostaticstress_input + stress_len);
         std::vector<double> steam(Steampressure_input, Steampressure_input + steam_len);
 
-        Initialization(
-            Sciantix_history,
-            Sciantix_variables,
-            Sciantix_diffusion_modes,
-            Sciantix_diffusion_modes_NUS,
-            temperature,
-            fissionrate,
-            stress,
-            steam);
+        Initialization(Sciantix_history,
+                       Sciantix_variables,
+                       Sciantix_diffusion_modes,
+                       Sciantix_diffusion_modes_NUS,
+                       temperature,
+                       fissionrate,
+                       stress,
+                       steam);
     }
 }
