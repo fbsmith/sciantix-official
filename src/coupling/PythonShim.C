@@ -1,4 +1,5 @@
 #include "Initialization.h"
+#include "MainVariables.h"
 #include <vector>
 
 extern "C"
@@ -21,6 +22,13 @@ extern "C"
         std::vector<double> steam(Steampressure_input, Steampressure_input + steam_len);
 
         Initialization(
-            Sciantix_history, Sciantix_variables, Sciantix_diffusion_modes, temperature, fissionrate, stress, steam);
+            Sciantix_history,
+            Sciantix_variables,
+            Sciantix_diffusion_modes,
+            Sciantix_diffusion_modes_NUS,
+            temperature,
+            fissionrate,
+            stress,
+            steam);
     }
 }
