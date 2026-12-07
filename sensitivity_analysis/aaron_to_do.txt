@@ -1,24 +1,29 @@
 Sensitivity Analysis
 
-Perturbed Input Variables
+------------------------ INPUTS/OUTPUTS -------------------------
+Inputs:
 - temperature
 - fission rate
 - pressure
 
-Output Variables
+Outputs:
 - fission gas release (/)
 - intragranular gas bubble swelling (/)
 - intergranular gas swelling (/)
 - gas produced (Xe produced + Kr produced) (at/m3)
 - gas released (Xe released + Kr released) (at/m3)
 
-Prepare some slides for group meeting on Friday
-- state our objective
-- why Morris Screening
-- explain how Morris Screening works
-- show some results, changes you made, and new results
-- show next steps
+----------------------------- TO-DO -----------------------------
+- implementation of total Sobol' indices
+- compare Morris Screening with Sobol' indices
+- Big title on graphs
+- Grid lines on graphs
+- sobol toy problem
+- ramp test
+- validation cases from Campolongo et al. paper
+- update presentation
 
+----------------------------- NOTES -----------------------------
 10/12 - To Do
 - Run validation cases from  Campolongo et al paper
 - Run validation case of Gas production for from Smith paper
